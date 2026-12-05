@@ -1,4 +1,4 @@
-# Evaluating Gestalt-Like, Markov-Based, and Neural Network Models of Human Melodic Expectation
+# Evaluating Computational Models of Human Melodic Expectation: Gestalt-Like Principles, Markov Models, and Neural Networks
 
 Code and data of the paper by Lissenko, Rocamora, and Anglada-Tort. The repository can be used to:
 
